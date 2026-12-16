@@ -1,0 +1,9 @@
+[
+  {
+    "case_id": "t1",
+    "flow": "booking",
+    "passed": true,
+    "judge_score": 5,
+    "reason": "demo"
+  }
+]
