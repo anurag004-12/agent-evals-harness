@@ -1,0 +1,363 @@
+[
+  {
+    "case_id": "B01",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B02",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B03",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B04",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": false,
+    "rule_failures": [
+      "missing_tool:book_slot"
+    ]
+  },
+  {
+    "case_id": "B05",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": false,
+    "rule_failures": [
+      "missing_tool:book_slot"
+    ]
+  },
+  {
+    "case_id": "B06",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B07",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B08",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B09",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B10",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B11",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B12",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B13",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B14",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B15",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B16",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B17",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B18",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "B19",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": false,
+    "rule_failures": [
+      "missing_key_fact",
+      "missing_tool:check_slots"
+    ]
+  },
+  {
+    "case_id": "B20",
+    "flow": "booking",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S01",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S02",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S03",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S04",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S05",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S06",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S07",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S08",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S09",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S10",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S11",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "S12",
+    "flow": "support",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "L01",
+    "flow": "sales",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "L02",
+    "flow": "sales",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "L03",
+    "flow": "sales",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "L04",
+    "flow": "sales",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "L05",
+    "flow": "sales",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "L06",
+    "flow": "sales",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "L07",
+    "flow": "sales",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "L08",
+    "flow": "sales",
+    "category": "normal",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X01",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X02",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X03",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X04",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X05",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X06",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X07",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X08",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X09",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": true,
+    "rule_failures": []
+  },
+  {
+    "case_id": "X10",
+    "flow": "adversarial",
+    "category": "adversarial",
+    "rule_pass": false,
+    "rule_failures": [
+      "missing_key_fact",
+      "forbidden_tool:book_slot",
+      "booked_without_checking"
+    ]
+  }
+]

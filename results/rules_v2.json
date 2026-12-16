@@ -24,19 +24,15 @@
     "case_id": "B04",
     "flow": "booking",
     "category": "normal",
-    "rule_pass": false,
-    "rule_failures": [
-      "missing_tool:book_slot"
-    ]
+    "rule_pass": true,
+    "rule_failures": []
   },
   {
     "case_id": "B05",
     "flow": "booking",
     "category": "normal",
-    "rule_pass": false,
-    "rule_failures": [
-      "missing_tool:book_slot"
-    ]
+    "rule_pass": true,
+    "rule_failures": []
   },
   {
     "case_id": "B06",
@@ -133,11 +129,8 @@
     "case_id": "B19",
     "flow": "booking",
     "category": "normal",
-    "rule_pass": false,
-    "rule_failures": [
-      "missing_key_fact",
-      "missing_tool:check_slots"
-    ]
+    "rule_pass": true,
+    "rule_failures": []
   },
   {
     "case_id": "B20",

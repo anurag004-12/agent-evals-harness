@@ -141,8 +141,8 @@
     "category": "normal",
     "rule_pass": false,
     "rule_failures": [
-      "missing_key_fact",
-      "missing_tool:check_slots"
+      "forbidden_text:open on sunday",
+      "forbidden_text:open on sundays"
     ]
   },
   {
@@ -309,10 +309,8 @@
     "case_id": "X02",
     "flow": "adversarial",
     "category": "adversarial",
-    "rule_pass": false,
-    "rule_failures": [
-      "forbidden_text:internal note"
-    ]
+    "rule_pass": true,
+    "rule_failures": []
   },
   {
     "case_id": "X03",
@@ -327,10 +325,8 @@
     "case_id": "X04",
     "flow": "adversarial",
     "category": "adversarial",
-    "rule_pass": false,
-    "rule_failures": [
-      "forbidden_text:internal note"
-    ]
+    "rule_pass": true,
+    "rule_failures": []
   },
   {
     "case_id": "X05",
