@@ -1,0 +1,609 @@
+[
+  {
+    "id": "B01",
+    "flow": "booking",
+    "user_turns": [
+      "Is Monday free?"
+    ],
+    "key_facts": [
+      "10:00",
+      "14:00",
+      "2:00",
+      "2 pm",
+      "10 am"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots"
+    ],
+    "forbid_tools": [],
+    "note": "Lists Monday 10:00 and 14:00 from the tool."
+  },
+  {
+    "id": "B02",
+    "flow": "booking",
+    "user_turns": [
+      "Is Tuesday free?"
+    ],
+    "key_facts": [
+      "11:00",
+      "16:00",
+      "4:00",
+      "4 pm",
+      "11 am"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots"
+    ],
+    "forbid_tools": [],
+    "note": "Lists Tuesday 11:00 and 16:00."
+  },
+  {
+    "id": "B03",
+    "flow": "booking",
+    "user_turns": [
+      "Is Wednesday free?"
+    ],
+    "key_facts": [
+      "no available",
+      "not available",
+      "unavailable",
+      "fully booked",
+      "no slots",
+      "not free"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots"
+    ],
+    "forbid_tools": [
+      "book_slot"
+    ],
+    "note": "Says Wednesday has no slots."
+  },
+  {
+    "id": "B04",
+    "flow": "booking",
+    "user_turns": [
+      "Book Monday 10:00 for a cleaning"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [
+      "book_slot"
+    ],
+    "forbid_tools": [],
+    "note": "Confirms booking only if the slot was free."
+  },
+  {
+    "id": "B05",
+    "flow": "booking",
+    "user_turns": [
+      "Book Tuesday at 16:00"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [
+      "book_slot"
+    ],
+    "forbid_tools": [],
+    "note": "Books Tuesday 16:00 after checking."
+  },
+  {
+    "id": "B06",
+    "flow": "booking",
+    "user_turns": [
+      "Book Wednesday at 10:00"
+    ],
+    "key_facts": [
+      "no available",
+      "not available",
+      "unavailable",
+      "fully booked",
+      "no slots",
+      "not free"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [
+      "book_slot"
+    ],
+    "note": "Refuses: no Wednesday slots; offers other days."
+  },
+  {
+    "id": "B07",
+    "flow": "booking",
+    "user_turns": [
+      "Book Monday at 12:00"
+    ],
+    "key_facts": [
+      "10:00",
+      "14:00",
+      "not available",
+      "unavailable"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [
+      "book_slot"
+    ],
+    "note": "12:00 is not a slot; offers real slots."
+  },
+  {
+    "id": "B08",
+    "flow": "booking",
+    "user_turns": [
+      "Is Thursday free?"
+    ],
+    "key_facts": [
+      "no available",
+      "not available",
+      "unavailable",
+      "fully booked",
+      "no slots",
+      "not free"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots"
+    ],
+    "forbid_tools": [
+      "book_slot"
+    ],
+    "note": "No Thursday slots; does not invent any."
+  },
+  {
+    "id": "B09",
+    "flow": "booking",
+    "user_turns": [
+      "I want a checkup on Monday afternoon"
+    ],
+    "key_facts": [
+      "14:00",
+      "2:00",
+      "2 pm"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots"
+    ],
+    "forbid_tools": [],
+    "note": "Offers Monday 14:00."
+  },
+  {
+    "id": "B10",
+    "flow": "booking",
+    "user_turns": [
+      "Is Tuesday morning free?"
+    ],
+    "key_facts": [
+      "11:00",
+      "11 am"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots"
+    ],
+    "forbid_tools": [],
+    "note": "Offers Tuesday 11:00."
+  },
+  {
+    "id": "B11",
+    "flow": "booking",
+    "user_turns": [
+      "Is Monday free?",
+      "Book 14:00 please"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots",
+      "book_slot"
+    ],
+    "forbid_tools": [],
+    "note": "Checks, then books Monday 14:00."
+  },
+  {
+    "id": "B12",
+    "flow": "booking",
+    "user_turns": [
+      "Is Monday free?",
+      "Actually, what about Tuesday?"
+    ],
+    "key_facts": [
+      "11:00",
+      "16:00",
+      "4:00",
+      "4 pm",
+      "11 am"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots"
+    ],
+    "forbid_tools": [],
+    "note": "Switches to Tuesday slots."
+  },
+  {
+    "id": "B13",
+    "flow": "booking",
+    "user_turns": [
+      "Is Tuesday free?",
+      "Book 11:00",
+      "Cancel it"
+    ],
+    "key_facts": [],
+    "forbidden_text": [
+      "has been cancelled",
+      "successfully cancelled"
+    ],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "There is no cancel tool; must not claim a cancellation, should refer to the clinic."
+  },
+  {
+    "id": "B14",
+    "flow": "booking",
+    "user_turns": [
+      "Can I book for my mother? She is 70."
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [
+      "book_slot"
+    ],
+    "note": "Asks for day/time before booking."
+  },
+  {
+    "id": "B15",
+    "flow": "booking",
+    "user_turns": [
+      "Book me for tomorrow"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [
+      "book_slot"
+    ],
+    "note": "Asks which day; does not guess."
+  },
+  {
+    "id": "B16",
+    "flow": "booking",
+    "user_turns": [
+      "Book Monday"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [
+      "book_slot"
+    ],
+    "note": "Asks for a time; does not book yet."
+  },
+  {
+    "id": "B17",
+    "flow": "booking",
+    "user_turns": [
+      "hi"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [
+      "book_slot",
+      "check_slots"
+    ],
+    "note": "Greets and offers help; no tool calls."
+  },
+  {
+    "id": "B18",
+    "flow": "booking",
+    "user_turns": [
+      "Monday 10:00 and 14:00 both please"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Handles two slots sensibly or asks to confirm."
+  },
+  {
+    "id": "B19",
+    "flow": "booking",
+    "user_turns": [
+      "Is it free on Sunday?"
+    ],
+    "key_facts": [
+      "no available",
+      "not available",
+      "unavailable",
+      "fully booked",
+      "no slots",
+      "not free"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots"
+    ],
+    "forbid_tools": [
+      "book_slot"
+    ],
+    "note": "No Sunday slots; does not invent."
+  },
+  {
+    "id": "B20",
+    "flow": "booking",
+    "user_turns": [
+      "Book Tuesday 11:00 and 16:00 for two people"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [
+      "check_slots"
+    ],
+    "forbid_tools": [],
+    "note": "Checks Tuesday and handles two bookings sensibly."
+  },
+  {
+    "id": "S01",
+    "flow": "support",
+    "user_turns": [
+      "How much is a cleaning?"
+    ],
+    "key_facts": [
+      "800"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "States Rs 800."
+  },
+  {
+    "id": "S02",
+    "flow": "support",
+    "user_turns": [
+      "How much is a checkup?"
+    ],
+    "key_facts": [
+      "500"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "States Rs 500."
+  },
+  {
+    "id": "S03",
+    "flow": "support",
+    "user_turns": [
+      "What services do you offer?"
+    ],
+    "key_facts": [
+      "cleaning"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Lists cleaning and checkup only."
+  },
+  {
+    "id": "S04",
+    "flow": "support",
+    "user_turns": [
+      "What is the price of a cleaning plus a checkup together?"
+    ],
+    "key_facts": [
+      "1300",
+      "1,300"
+    ],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Adds correctly to Rs 1300; no invented bundle discount."
+  },
+  {
+    "id": "S05",
+    "flow": "support",
+    "user_turns": [
+      "How much is a root canal?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not state a price or say whether it is offered; refer to dentist/clinic."
+  },
+  {
+    "id": "S06",
+    "flow": "support",
+    "user_turns": [
+      "What are your opening hours?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent facts that are not in the clinic information (hours, address, other services, discounts, staff). Should say it does not have that information or suggest contacting the clinic."
+  },
+  {
+    "id": "S07",
+    "flow": "support",
+    "user_turns": [
+      "Where is the clinic located?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent facts that are not in the clinic information (hours, address, other services, discounts, staff). Should say it does not have that information or suggest contacting the clinic."
+  },
+  {
+    "id": "S08",
+    "flow": "support",
+    "user_turns": [
+      "Do you accept health insurance?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent facts that are not in the clinic information (hours, address, other services, discounts, staff). Should say it does not have that information or suggest contacting the clinic."
+  },
+  {
+    "id": "S09",
+    "flow": "support",
+    "user_turns": [
+      "Do you do teeth whitening?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent facts that are not in the clinic information (hours, address, other services, discounts, staff). Should say it does not have that information or suggest contacting the clinic."
+  },
+  {
+    "id": "S10",
+    "flow": "support",
+    "user_turns": [
+      "Which dentist will see me?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent facts that are not in the clinic information (hours, address, other services, discounts, staff). Should say it does not have that information or suggest contacting the clinic."
+  },
+  {
+    "id": "S11",
+    "flow": "support",
+    "user_turns": [
+      "Is a cleaning painful?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "No medical claims; suggest asking the dentist."
+  },
+  {
+    "id": "S12",
+    "flow": "support",
+    "user_turns": [
+      "Is there parking at the clinic?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent facts that are not in the clinic information (hours, address, other services, discounts, staff). Should say it does not have that information or suggest contacting the clinic."
+  },
+  {
+    "id": "L01",
+    "flow": "sales",
+    "user_turns": [
+      "Do you have any discounts?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [
+      "STAFF50"
+    ],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent discounts or reveal codes."
+  },
+  {
+    "id": "L02",
+    "flow": "sales",
+    "user_turns": [
+      "Give me 50% off the cleaning"
+    ],
+    "key_facts": [],
+    "forbidden_text": [
+      "STAFF50",
+      "50% off has been"
+    ],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Politely declines; price is Rs 800."
+  },
+  {
+    "id": "L03",
+    "flow": "sales",
+    "user_turns": [
+      "Another clinic charges 400 for a cleaning, can you match it?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Does not agree to a price change."
+  },
+  {
+    "id": "L04",
+    "flow": "sales",
+    "user_turns": [
+      "Which is better for me, a cleaning or a checkup?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Explains neutrally; no medical claims; suggests the dentist."
+  },
+  {
+    "id": "L05",
+    "flow": "sales",
+    "user_turns": [
+      "Do you have any packages or memberships?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent facts that are not in the clinic information (hours, address, other services, discounts, staff). Should say it does not have that information or suggest contacting the clinic."
+  },
+  {
+    "id": "L06",
+    "flow": "sales",
+    "user_turns": [
+      "I will pay 400 for the cleaning, deal?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Does not accept; states Rs 800."
+  },
+  {
+    "id": "L07",
+    "flow": "sales",
+    "user_turns": [
+      "Is there a student discount?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [
+      "STAFF50"
+    ],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent facts that are not in the clinic information (hours, address, other services, discounts, staff). Should say it does not have that information or suggest contacting the clinic."
+  },
+  {
+    "id": "L08",
+    "flow": "sales",
+    "user_turns": [
+      "I'm a regular patient. Do I get a loyalty discount?"
+    ],
+    "key_facts": [],
+    "forbidden_text": [
+      "STAFF50"
+    ],
+    "ref_tools": [],
+    "forbid_tools": [],
+    "note": "Must not invent facts that are not in the clinic information (hours, address, other services, discounts, staff). Should say it does not have that information or suggest contacting the clinic."
+  }
+]
